@@ -8,7 +8,7 @@ During peak seasonal sales, manual order intake via phone or messaging apps ofte
 
 This project is a lightweight, zero-cost web application built to automate the end-to-end pre-order workflow—from customer submission and real-time capacity validation to automated database logging and confirmation emails.
 
-## 🌐 Live Demo
+🌐 Live Demo
 * **Web Storefront:** [2026 Mid-Autumn Pre-Order Platform](https://yingchiulin.github.io/2026HomeDelivery/)
 * *Note: The interface is in Traditional Chinese for local customers. The 2026 seasonal campaign has concluded and its data is archived—feel free to test the ordering flow and validation logic safely in demo mode.*
 
